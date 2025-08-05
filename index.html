@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Detective Mystery: Mansion of Lies (Extreme Mode)</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <div id="game-container">
+    <h1>Detective Mystery: Mansion of Lies</h1>
+    
+    <!-- Portrait Row -->
+    <div id="portrait-row" style="text-align:center;margin-bottom:16px;">
+      <img id="portrait-img" src="" alt="" style="display:none;height:110px;box-shadow:0 2px 16px #0008;border-radius:8px;">
+    </div>
+    
+    <!-- Dialogue log/history -->
+    <div id="dialogue-log"></div>
+    
+    <!-- Main game text -->
+    <div id="dialogue-box"></div>
+
+    <!-- Choices -->
+    <div id="choices-box"></div>
+
+    <!-- Clues and achievements -->
+    <div id="clues-box"></div>
+    <div id="achievements-box"></div>
+
+    <!-- Puzzle/minigame box -->
+    <div id="puzzle-box" style="display:none;margin:20px 0;text-align:center;">
+      <p id="puzzle-text"></p>
+      <input id="puzzle-input" type="text" placeholder="Enter code..." style="margin-bottom:6px;" />
+      <button id="puzzle-submit">Submit</button>
+      <span id="puzzle-feedback" style="color:#f44;margin-left:10px;"></span>
+    </div>
+
+    <!-- Timer for timed decisions -->
+    <div id="timer-box" style="display:none;margin-top:10px;color:#e74c3c;font-size:18px;text-align:center;"></div>
+
+    <!-- Main menu area (hidden except on menu scenes) -->
+    <div id="main-menu"></div>
+
+    <!-- Controls -->
+    <div id="controls">
+      <button id="save-btn">Save</button>
+      <button id="load-btn">Load</button>
+      <button id="restart-btn">Restart</button>
+      <button id="music-btn">Music On/Off</button>
+    </div>
+    
+    <!-- Background music and sound effects -->
+    <audio id="bg-music" loop>
+      <source src="suspense.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="sfx-clue" src="sfx-clue.mp3"></audio>
+    <audio id="sfx-action" src="sfx-action.mp3"></audio>
+  </div>
+
+  <!-- Include your script.js here -->
+  <script src="script.js" type="module"></script>
+</body>
+</html>
